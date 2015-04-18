@@ -1,3 +1,5 @@
+This is a working title
+
 Loss conditions:
 - Owners affection towards you hits zero
     * Owner dying is a loss (instant affection = zero)
