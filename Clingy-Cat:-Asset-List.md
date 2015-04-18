@@ -4,6 +4,22 @@ Some major guidelines:
 * Assets have named animations, with frames and durations: 
 * Scene assets will be 900px wide x 600x tall
 
+### Room definitions
+```json
+{
+    "type": "room",
+    "name": "kitchen",
+    "path" : "/rooms/kitchen.png",
+    "objects": [
+                            { "id": " sink", "x": 12, "y": 12 },
+                            ...
+                      ],
+    "portals":[
+                        { "to": "bedroom", "sprite": "door3", "x": 12, "y": 12},
+                        ...
+    ]
+}
+
 ### Sprite definitions
 ```json
 {
