@@ -1,4 +1,4 @@
-Global Thermonuclear Warfare (Courtesy of a computer hack?)
+1. Global Thermonuclear Warfare (Courtesy of a computer hack?)
 
 Cats - Final Destination - murder / breaking up marriage
 
@@ -22,5 +22,5 @@ Stress relief
 
 Loss conditions:
 - Owners affection towards you hits zero
--- Owner dying is a loss (instant affection = zero)
--- Owner catches you doing heinous crime
+* - Owner dying is a loss (instant affection = zero)
+* - Owner catches you doing heinous crime
