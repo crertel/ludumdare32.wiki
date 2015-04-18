@@ -19,6 +19,7 @@ Some major guidelines:
                         ...
     ]
 }
+```
 
 ### Sprite definitions
 ```json
