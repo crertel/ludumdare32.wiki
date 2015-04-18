@@ -7,3 +7,13 @@ Chemical Warfare Simulator 2015
 Disease Spread
 
 Reasons for Middleschool Suicide - psychological warfare
+
+***
+
+Cats messing with owner - points based, maximize awfulness before murdering him
+
+Ways to murder them
+- Blowdryer
+- Trip and fall on stairs
+
+But lets try and go with the PG version first?
