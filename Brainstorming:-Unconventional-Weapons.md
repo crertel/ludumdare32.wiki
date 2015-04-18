@@ -22,5 +22,5 @@ Stress relief
 
 Loss conditions:
 - Owners affection towards you hits zero
-* - Owner dying is a loss (instant affection = zero)
-* - Owner catches you doing heinous crime
+    * Owner dying is a loss (instant affection = zero)
+    * Owner catches you doing heinous crime
