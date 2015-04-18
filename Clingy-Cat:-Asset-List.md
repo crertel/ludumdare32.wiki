@@ -2,7 +2,7 @@ Some major guidelines:
 
 * Art is handled on spritesheets (power of 2)
 * Assets have named animations, with frames and durations: 
-
+* Scene assets will be 900px wide x 600x tall
 
 ### Sprite definitions
 ```json
