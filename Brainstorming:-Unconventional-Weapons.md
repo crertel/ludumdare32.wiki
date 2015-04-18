@@ -19,3 +19,8 @@ Ways to murder them
 But lets try and go with the PG version first?
 
 Stress relief
+
+Loss conditions:
+- Owners affection towards you hits zero
+-- Owner dying is a loss (instant affection = zero)
+-- Owner catches you doing heinous crime
