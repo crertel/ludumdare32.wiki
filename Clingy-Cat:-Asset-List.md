@@ -41,6 +41,7 @@ Assets:
     * Flip over on belly
     * Taking Shit
     * Coughing up hair ball
+
 * Owner
     * Walking
     * Standing Desk
@@ -48,6 +49,11 @@ Assets:
     * Yawning
     * Getting coffee
 
+* Objects
+    * Cat shit
+    * Hair ball
+    * Glass
+    * Music Notes
 *Environment*
 * Wall tile
 * Floor tile
