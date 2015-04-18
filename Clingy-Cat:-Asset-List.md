@@ -35,7 +35,18 @@ Assets:
 
 *Characters*
 * Cat
+    * Walking
+    * Opening Mouth
+    * Hunched + Butt wiggle
+    * Flip over on belly
+    * Taking Shit
+    * Coughing up hair ball
 * Owner
+    * Walking
+    * Standing Desk
+    * Writing on Computer
+    * Yawning
+    * Getting coffee
 
 *Environment*
 * Wall tile
