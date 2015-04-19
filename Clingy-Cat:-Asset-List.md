@@ -11,7 +11,7 @@ Some major guidelines:
     "name": "kitchen",
     "path" : "/rooms/kitchen.png",
     "objects": [
-                            { "id": " sink", "x": 12, "y": 12 },
+                            { "name": " sink", "x": 12, "y": 12 },
                             ...
                       ],
     "portals":[
